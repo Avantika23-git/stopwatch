@@ -1,0 +1,44 @@
+*
+{
+    margin: 0px;
+    padding: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+    box-sizing: border-box;
+}
+body
+{
+    background: linear-gradient(to right, #3a1c71, #d76d77, #ffaf7b);
+
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bo
+{
+    background-color: aliceblue;
+    height: fit-content;
+    width: fit-content;
+    padding: 50px;
+    border-radius: 60px 10px 60px 10px;
+    box-shadow: 5px 5px 10px wheat;
+}
+.heading
+{
+    color: brown;
+    text-align: center;
+    font-size: xx-large;
+}
+h1
+{
+    font-size: 50px;
+}
+button
+{
+    border-color: brown;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 5px;
+    margin: 5px;
+    color: wheat;
+}
